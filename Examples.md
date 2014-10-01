@@ -1,4 +1,3 @@
-## Examples
 Here are some coding examples of jdrawinglib. 
 Basically we have a [Canvas], and a lot of geometric elements. The canvas itself is a `JPanel`, so you can use it however you see fit, but for beginners sake we also have a [CanvasFrame] which is the one that we will use in the examples.
 
