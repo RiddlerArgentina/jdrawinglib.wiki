@@ -1,4 +1,3 @@
-# Samples
 This are some sample applications with jdrawinglib, they aren't totally tested, the code will eventually be uploaded to GitHub (I need to clean them a bit).
 Remember that in order to run this examples you'll need to have [Java 7] in your computer.
 
