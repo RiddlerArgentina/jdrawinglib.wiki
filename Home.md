@@ -28,7 +28,8 @@ library).
 ![Plotting](https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/screenshots/screen7.png)
 
 ## Contact
-* Federico Vera <dktcoding [at] gmail>
+* Federico Vera `<dktcoding [at] gmail>`
+* [@dktcoding](https://twitter.com/dktcoding)
 
 [here]: https://github.com/dktcoding/jdrawinglib
 [launchpad]: https://launchpad.net/jdrawinglib/+download
