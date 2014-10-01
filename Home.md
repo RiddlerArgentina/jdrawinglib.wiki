@@ -9,7 +9,7 @@ help you get started.
   1. Or download the compiled library from [launchpad]
 2. Browse the examples and test them (there are some included in the 
 library).
-3. Try some code samples.
+3. Try some [sample applications].
  
 ## Screenshots
 ##### This is a small test of jdrawinglib
@@ -33,3 +33,4 @@ library).
 
 [here]: https://github.com/dktcoding/jdrawinglib
 [launchpad]: https://launchpad.net/jdrawinglib/+download
+[sample applications]: https://github.com/dktcoding/jdrawinglib/wiki/Samples
