@@ -7,7 +7,7 @@ help you get started.
 1. Get a copy of jdrawinglib:
   1. You can either build it from source with the instructions found in [here].
   1. Or download the compiled library from [launchpad]
-2. Browse the examples and test them (there are some included in the 
+2. Browse the [examples] and test them (there are some included in the 
 library).
 3. Try some [sample applications].
  
@@ -33,4 +33,5 @@ library).
 
 [here]: https://github.com/dktcoding/jdrawinglib
 [launchpad]: https://launchpad.net/jdrawinglib/+download
+[examples]: https://github.com/dktcoding/jdrawinglib/wiki/Examples
 [sample applications]: https://github.com/dktcoding/jdrawinglib/wiki/Samples
