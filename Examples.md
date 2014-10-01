@@ -1,8 +1,8 @@
-Here are some coding examples of jdrawinglib. 
+Here are some coding examples of `jdrawinglib`. 
 Basically we have a [Canvas], and a lot of geometric elements. The canvas itself is a `JPanel`, so you can use it however you see fit, but for beginners sake we also have a [CanvasFrame] which is the one that we will use in the examples.
 
 ## Usage Template
-The basic template to create a CanvasFrame and setting everything up is as follows:
+The basic template to create a `CanvasFrame` and setting everything up is as follows:
 
 ```java
 import com.dkt.graphics.canvas.Canvas;
