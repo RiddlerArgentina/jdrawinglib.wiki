@@ -34,4 +34,4 @@ library).
 [here]: https://github.com/dktcoding/jdrawinglib
 [launchpad]: https://launchpad.net/jdrawinglib/+download
 [examples]: https://github.com/dktcoding/jdrawinglib/wiki/Examples
-[sample applications]: https://github.com/dktcoding/jdrawinglib/wiki/Samples
+[sample applications]: https://github.com/dktcoding/jdrawinglib/wiki/Sample-Applications
