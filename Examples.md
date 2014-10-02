@@ -55,12 +55,12 @@ There are three basic _graphical elements_ all of which inherit from [GraphicE]:
 All of this elements are contained in the `com.dkt.graphics.elements` package
 
 ### Basic element list
-* `GArc`: An arc of a circle
+* `GArc`: An arc of an oval
 * `GCircle`: A circle (an oval contained on a square box)
 * `GImage`: An image, this object can also be used as `Paint`
 * `GLine`: Represents a line segment
 * `GOval`: An oval contained in a box
-* `GPath`: Represents an ordered array of pixels (usually we plot functions with it)
+* `GPath`: Represents an ordered array of pixels (usually used to plot functions)
 * `GPoint`: Represents a pixel in the screen, although it can be drawn as a cross.
 * `GPointArray`: Represents an unordered array of pixels.
 * `GPoly`: A closed `GPath` 
@@ -71,14 +71,31 @@ All of this elements are contained in the `com.dkt.graphics.elements` package
 * `Graphic`: `GraphicE` container
 
 ## Graphical elements extras
-There are a lot of extra classes in this library, some of them are pretty handy, and the others... not so much. The idea behind this classes was to show what can be done with a few graphical objects, but time passed, and some of them are pretty neat.
+There are some extra classes in this library, some of them are pretty handy, and the others... not so much. The idea behind this classes was to show what can be done with a few graphical objects, but time passed, and some of them are pretty neat.
 All of this elements are contained in the `com.dkt.graphics.extras` package.
 
+Three basic categories can be found in the `extras` package:
+* Extensions of the `Graphic` class:
+ * `GAxis`: Draws a set of Cartesian axes, with the possibility of having a grid. 
+ * `GGrid`: Draws a grid on the canvas.
+ * `GPVector`: Represents a vector and it's projections.
+ * `GVectorPolygon`: Represents a vectorial polygon.
+ * `GPixMap`: Represents a pixmap (an image expressed pixel by pixel).
+ * `GSprite`: An array of `GPixMap` used to create animations.
+* Additional components for the `Graphic` class:
+ * `GClip`: Wraps a clipping zone.
+ * `GTransform`: Wraps an affine transform.
+* `Formula` related classes:
+ * `GFormula`: Solves an equation (`GCalculable`) for a given interval.
+ * `GCalculable`: Wraps a formula in code.
+ * `GCalculableTimer`: Solves an equation using multiple threads, this may sound silly, but check out [ParametricFun].
+ 
+
 ```
-//@TODO list more features and classes
-//@TODO add examples
+//@TODO add code examples
 ```
 
 [Canvas]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/canvas/Canvas.java
 [CanvasFrame]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/canvas/CanvasFrame.java
 [GraphicE]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/elements/GraphicE.java
+[ParametricFun]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/samples/ParametricFun.jar
