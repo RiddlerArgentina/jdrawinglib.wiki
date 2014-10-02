@@ -10,7 +10,7 @@ import com.dkt.graphics.canvas.CanvasFrame;
 
 public class Template {
     public static void main(String[] args) {
-        ////////////////////////////////////////////////////////////////////////
+        /////////////////////////////////////////////////////////////
         //The name that appears in the window
         String title = "Template";
         //We need to create a new frame
@@ -21,19 +21,21 @@ public class Template {
         frame.setSize(550/*width*/, 550/*height*/);
         //Extract a reference to the canvas from the frame
         Canvas canvas = frame.getCanvas();
-        //Tell the canvas to center the origin of coordinates, which by 
-        //default is located in the upper left corner
+        //Tell the canvas to center the origin of coordinates, which 
+        //by default is located in the upper left corner
         canvas.setCenterOrigin(true);
-        //Tell the canvas to invert the Y axis, this way we will consider all
-        //positive Y increments from the origin of coordinates to the title bar
+        //Tell the canvas to invert the Y axis, this way we will 
+        //consider all positive Y increments from the origin of 
+        //coordinates to the title bar
         canvas.setInvertYAxis(true);
-        ////////////////////////////////////////////////////////////////////////
+        /////////////////////////////////////////////////////////////
         
         // -->           Application logic goes HERE               <--
 
-        //In order for the elements to be drawn in the canvas, it's necessary to
-        //call 'canvas.repaint()' after we add the elements to it.
-        //PS: The canvas has an autorepaint feature (disabled by default).
+        //In order for the elements to be drawn in the canvas, it's 
+        //necessary to call 'canvas.repaint()' after we add the 
+        //elements to it.
+        //PS: There's an autorepaint feature (disabled by default).
         canvas.repaint();
     }
 }
