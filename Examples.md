@@ -17,15 +17,15 @@ public class Template {
         CanvasFrame frame = new CanvasFrame(title);
         //And make it visible
         frame.setVisible(true);
-        //We set a size (whichever you want)
+        //Set a size in pixels (whichever you want)
         frame.setSize(550/*width*/, 550/*height*/);
-        //We extract a reference to the canvas contained in the frame
+        //Extract a reference to the canvas from the frame
         Canvas canvas = frame.getCanvas();
-        //We tell the canvas to center the origin of coordinates, which by 
+        //Tell the canvas to center the origin of coordinates, which by 
         //default is located in the upper left corner
         canvas.setCenterOrigin(true);
-        //We invert the Y axis, this way we will consider all positive Y 
-        //increments from the origin of coordinates to the title bar
+        //Tell the canvas to invert the Y axis, this way we will consider all
+        //positive Y increments from the origin of coordinates to the title bar
         canvas.setInvertYAxis(true);
         ////////////////////////////////////////////////////////////////////////
         
@@ -75,7 +75,7 @@ There are a lot of extra classes in this library, some of them are pretty handy,
 All of this elements are contained in the `com.dkt.graphics.extras` package.
 
 ```
-//@TODO list some features and classes
+//@TODO list more features and classes
 //@TODO add examples
 ```
 
