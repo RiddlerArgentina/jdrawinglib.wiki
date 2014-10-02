@@ -30,7 +30,7 @@ public class Template {
         canvas.setInvertYAxis(true);
         /////////////////////////////////////////////////////////////
         
-        // -->           Application logic goes HERE               <--
+        // -->           Application logic goes HERE             <--
 
         //In order for the elements to be drawn in the canvas, it's 
         //necessary to call 'canvas.repaint()' after we add the 
