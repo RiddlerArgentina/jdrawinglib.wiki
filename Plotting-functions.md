@@ -3,13 +3,13 @@ but the easiest way is to use `Calculable` and `GFormula`.
 
 All the code examples assume you are using the [usage template].
 
-### Import the classes
+#### Import the classes
 ```java
 import com.dkt.graphics.exceptions.DomainException;
 import com.dkt.graphics.extras.GFormula;
 import com.dkt.graphics.extras.formula.Calculable;
 ```
-### Create a new `Calculable` object and implement `f(x)`
+#### Create a new `Calculable` object and implement `f(x)`
 In our case we are implementing a simple `sin(x)`, since all the real numbers
 are a part of the domain of `sin(x)` we won't bother with the `DomainException`.
 ```java
@@ -28,7 +28,7 @@ calculable.setScaleX(40);
 calculable.setScaleY(60);
 ```
 
-### Create a `GFormula` and calculate it
+#### Create a `GFormula` and calculate it
 `Calculable` objects are just a container for `f(x)` and it's scales, but the
 real calculation is done by `GFormula`. This class provides some methods to 
 calculate paths, areas and points.
@@ -40,7 +40,7 @@ formula.calculatePath(-Math.PI, Math.PI, 0.01);
 canvas.add(formula);
 ```
 
-### Beautify it 
+#### Beautify it 
 This isn't actually necessary, but it does give a nice effect. First we'll 
 create a `GAxis` object and add it to the canvas, since the axis should really
 be behind the graph, this could be added first, or we could use 
