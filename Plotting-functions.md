@@ -56,4 +56,4 @@ And the final result should be something like this (the final code is [here]):
 
 ![Screenshot](https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/examples/plotting/sin.png)
 [here]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/examples/plotting/Plotting.java
-[usage template]: https://github.com/dktcoding/jdrawinglib/wiki/Examples
+[usage template]: https://github.com/dktcoding/jdrawinglib/wiki/Examples#usage-template
