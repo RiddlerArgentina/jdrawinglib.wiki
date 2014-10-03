@@ -43,7 +43,8 @@ canvas.add(formula);
 #### Beautify it 
 This isn't actually necessary, but it does give a nice effect. First we'll 
 create a `GAxis` object and add it to the canvas, since the axis should really
-be behind the graph, this could be added first, or we could use 
+be behind the graph, this could be achieved by adding the axis first, or simply
+adding the axes to the background of the canvas with 
 `canvas.addFixed(GraphicE)`.
 ```java
 GAxis axis = new GAxis(-300, 300, -300, 300);
