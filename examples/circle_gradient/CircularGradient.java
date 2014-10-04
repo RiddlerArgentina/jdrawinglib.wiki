@@ -1,5 +1,3 @@
-package ejemplosclase;
-
 import com.dkt.graphics.canvas.Canvas;
 import com.dkt.graphics.canvas.CanvasFrame;
 import com.dkt.graphics.elements.GCircle;
