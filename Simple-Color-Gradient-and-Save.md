@@ -36,9 +36,9 @@ And the result should be as follows:
 ![Screenshot](https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/examples/circle_gradient/trimmed_gradient.png)
 
 #### Save it to the disk
-There are several options to save a `Graphic` object to a file as an image (it
-can also be saved as text), but the recommended way is with the help of the 
-`Utils` class included in the `com.dkt.graphics.utils` package.
+There are several options to save the contents of a `Canvas` into a file as 
+an image (it can also be saved as text), but the recommended way is with the 
+help of the `Utils` class included in the `com.dkt.graphics.utils` package.
 There are two basic options with or without background, the main difference 
 being that the later will ignore the background paint and let it transparent.
 
