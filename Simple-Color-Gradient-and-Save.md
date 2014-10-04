@@ -55,7 +55,7 @@ try {
 }
 ```
 
-#### Trim the image
+#### Trim the image (alternative approach)
 There's an alternative approach for this process which includes trimming the 
 image to an optimum size (that is without all the extra space around the 
 drawing).
