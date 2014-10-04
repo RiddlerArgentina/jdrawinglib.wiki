@@ -61,19 +61,20 @@ image to an optimum size (that is without all the extra space around the
 drawing).
 
 There are three steps to achieve this:
-1. Create an image in memory from the canvas
+
+##### Create an image in memory from the canvas
 ```java
 // import BufferedImage from java.awt.image
 BufferedImage image = Utils.getImage(canvas, false);
 ```
-1. Trim the image:
+##### Trim the image:
 ```java
 // This method requires the color to omit, if the value
 // is null then it will omit r=0 g=0 b=0 a=0 which is 
 // the background set by Utils.getImage(...)
 image = Utils.trimImage(image, null);
 ```
-1. Save the image to a file:
+##### Save the image to a file:
 ```java
 // import File from java.io
 // import ImageIO from javax.imageio
