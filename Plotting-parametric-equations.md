@@ -1,7 +1,7 @@
 Let's plot some parametric equations, with a small twist. This is basically the
 core of [ParametricFun], and it was to that end that this class was created. For
 this example we'll use some easier equation.
- 
+
 In order to obtain some parametric equations, let's checkout [Wikipedia].
 
 For this example we'll be plotting:
@@ -16,7 +16,7 @@ import com.dkt.graphics.extras.formula.ParametricCalculable;
 import com.dkt.graphics.extras.formula.ParametricCalculableTimer;
 ```
 ### Declare variables
-Since this equations have a lot of parameters, we'll declare some auxiliary 
+Since this equations have a lot of parameters, we'll declare some auxiliary
 variables to clarify the code a bit.
 ```java
 // This values will change the output as explained
@@ -31,7 +31,7 @@ final double j = 2;
 ```
 
 ### Create a new `ParametricCalculable`
-We will create a new `ParametricCalculable` object, and implement `x(t)` and 
+We will create a new `ParametricCalculable` object, and implement `x(t)` and
 `y(t)` according to the specified equation, in this case:
 ```java
 ParametricCalculable eq = new ParametricCalculable() {
@@ -100,10 +100,14 @@ ParametricCalculableTimer#setActions(new AbstractTimer.Action() {
 });
 ```
 This comes in handy when dealing with the auto repaint feature, since we can use
-it to show an "animation" of the equation being calculated, but we need to 
+it to show an "animation" of the equation being calculated, but we need to
 cancel it once the calculation has finished. On the other hand, if we only care
-about the end result, it's much faster to calculate without drawing, and draw 
+about the end result, it's much faster to calculate without drawing, and draw
 all together once all the threads are done.
+
+The end result should look something like this:
+
+![image](https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/examples/parametric/test.gif)
 
 The final code can be downloaded from [here]
 
