@@ -53,7 +53,7 @@ As before we need to scale the equation, and set the interval and step:
 eq.setScaleX(80);
 eq.setScaleY(80);
 eq.startPoint(0);
-eq.endPoint(5 * Math.PI);
+eq.endPoint(2 * Math.PI);
 eq.step(0.000001);
 ```
 
