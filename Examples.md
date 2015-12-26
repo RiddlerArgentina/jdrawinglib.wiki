@@ -1,8 +1,11 @@
-Here are some coding examples of `jdrawinglib`. 
-Basically we have a [Canvas], and a lot of geometric elements. The canvas itself is a `JPanel`, so you can use it however you see fit, but for beginners sake we also have a [CanvasFrame] which is the one that we will use in the examples.
+Here are some coding examples of `jdrawinglib`.
+Basically we have a [Canvas], and a lot of geometric elements. The canvas itself
+is a `JPanel`, so you can use it however you see fit, but for beginners sake we
+also have a [CanvasFrame] which is the one that we'll use in the examples.
 
 ## Usage Template
-The basic template to create a `CanvasFrame` and setting everything up is as follows:
+The basic template to create a `CanvasFrame` and setting everything up is as
+follows:
 
 ```java
 import com.dkt.graphics.canvas.Canvas;
@@ -24,16 +27,16 @@ public class Template {
         //Tell the canvas to center the origin of coordinates,  
         //which by default is located in the upper left corner
         canvas.setCenterOrigin(true);
-        //Tell the canvas to invert the Y axis, this way we will 
-        //consider all positive Y increments from the origin of 
+        //Tell the canvas to invert the Y axis, this way we will
+        //consider all positive Y increments from the origin of
         //coordinates to the title bar
         canvas.setInvertYAxis(true);
         //////////////////////////////////////////////////////////
-        
+
         // -->         Application logic goes HERE            <--
 
-        //In order for the elements to be drawn in the canvas, is 
-        //necessary to call 'canvas.repaint()' after we add the 
+        //In order for the elements to be drawn in the canvas, is
+        //necessary to call 'canvas.repaint()' after we add the
         //elements to it.
         //PS: There's an autorepaint feature (disabled by default).
         canvas.repaint();
@@ -41,7 +44,8 @@ public class Template {
 }
 ```
 
-The basic application logic is pretty simple, you create a new graphical element, modify it's attributes and add it to the canvas.
+The basic application logic is pretty simple, you create a new graphical
+element, modify its attributes and add it to the canvas.
 
 ## Basic graphical elements
 There are three basic _graphical elements_ all of which inherit from [GraphicE]:
@@ -51,8 +55,10 @@ There are three basic _graphical elements_ all of which inherit from [GraphicE]:
  * and the possibility to be traslated on the (x,y) plane
 * `GFillableE`: This extend a bit `GraphicE` by adding:
  * a `fill paint` which will be the one used to fill the element
- * and a `fill` flag which if `false` (_default_) will make `GFillableE` act as `GraphicE` regardless of the fill paint.
-* `Graphic`: This are containers for `GraphicE` objects, and allow the creation of complex graphics using affine transforms, clipping areas, etc.
+ * and a `fill` flag which if `false` (_default_) will make `GFillableE` act as
+  `GraphicE` regardless of the fill paint.
+* `Graphic`: This are containers for `GraphicE` objects, and allow the creation
+ of complex graphics using affine transforms, clipping areas, etc.
 
 All of this elements are contained in the `com.dkt.graphics.elements` package
 
@@ -62,23 +68,30 @@ All of this elements are contained in the `com.dkt.graphics.elements` package
 * `GImage`: An image, this object can also be used as `Paint`
 * `GLine`: Represents a line segment
 * `GOval`: An oval contained in a box
-* `GPath`: Represents an ordered array of pixels (usually used to plot functions)
-* `GPoint`: Represents a pixel in the screen, although it can be drawn as a cross.
+* `GPath`: Represents an ordered array of pixels (usually used to plot
+   functions)
+* `GPoint`: Represents a pixel in the screen, although it can be drawn as a
+   cross.
 * `GPointArray`: Represents an unordered array of pixels.
-* `GPoly`: A closed `GPath` 
-* `GRegPoly`: A regular polygon with a given number of sides inscribed in a circle
+* `GPoly`: A closed `GPath`
+* `GRegPoly`: A regular polygon with a given number of sides inscribed in a
+   circle
 * `GRectangle`: A rectangle,
 * `GString`: Represents a String on the canvas
 * `GVector`: A line segment with a small arrow on one end
 * `Graphic`: `GraphicE` container
 
 ## Graphical elements extras
-There are some extra classes in this library, some of them are pretty handy, and the others... not so much. The idea behind this classes was to show what can be done with a few graphical objects, but time passed, and some of them are pretty neat.
+There are some extra classes in this library, some of them are pretty handy, and
+the others... not so much. The idea behind this classes was to show what can be
+done with a few graphical objects, but time passed, and some of them are pretty
+neat.
 All of this elements are contained in the `com.dkt.graphics.extras` package.
 
 Three basic categories can be found in the `extras` package:
 * Extensions of the `Graphic` class:
- * `GAxis`: Draws a set of Cartesian axes, with the possibility of having a grid. 
+ * `GAxis`: Draws a set of Cartesian axes, with the possibility of having a
+ grid. 
  * `GGrid`: Draws a grid on the canvas.
  * `GPVector`: Represents a vector and it's projections.
  * `GVectorPolygon`: Represents a vectorial polygon.
@@ -91,7 +104,7 @@ Three basic categories can be found in the `extras` package:
  * `GFormula`: Solves an equation (`GCalculable`) for a given interval.
  * `GCalculable`: Wraps a formula in code.
  * `GCalculableTimer`: Solves an equation using multiple threads, this may sound silly, but check out [ParametricFun].
- 
+
 
 ```
 //@TODO add code examples
