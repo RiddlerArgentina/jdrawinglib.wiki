@@ -52,7 +52,7 @@ There are three basic _graphical elements_ all of which inherit from [`GraphicE`
 * `GraphicE`: The most basic elements, which are primarily defined by:
  * a color (more precisely a `Paint`)
  * a stroke, used to draw the element
- * and the possibility to be traslated on the `(x,y)` plane
+ * and the possibility to be moved on the `(x,y)` plane
 * `GFillableE`: This extend a bit `GraphicE` by adding:
  * a `fill paint` which will be the one used to fill the element
  * and a `fill` flag which if `false` (_default_) will make `GFillableE` act as
@@ -68,8 +68,8 @@ All of this elements are contained in the `com.dkt.graphics.elements` package
 * `GImage`: An image, this object can also be used as `Paint`
 * `GLine`: Represents a line segment
 * `GOval`: An oval contained in a box
-* `GPath`: Represents an ordered array of pixels (usually used to plot
-   functions)
+* `GPath`: Represents an ordered array of pixels printed joining the points
+  in order
 * `GPoint`: Represents a pixel in the screen, although it can be drawn as a
    cross.
 * `GPointArray`: Represents an unordered array of pixels.
@@ -91,7 +91,7 @@ All of this elements are contained in the `com.dkt.graphics.extras` package.
 Three basic categories can be found in the `extras` package:
 * Extensions of the `Graphic` class:
  * `GAxis`: Draws a set of Cartesian axes, with the possibility of having a
- grid. 
+ grid.
  * `GGrid`: Draws a grid on the canvas.
  * `GPVector`: Represents a vector and it's projections.
  * `GVectorPolygon`: Represents a vectorial polygon.

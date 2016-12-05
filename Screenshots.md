@@ -2,7 +2,7 @@
 ![This is a small test of jdrawinglib](https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/screenshots/screen1.png)
 ##### Circuit
 ![Circuit](https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/screenshots/screen2.png)
-##### Other
+##### Technical
 ![Technical](https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/screenshots/screen3.png)
 ##### Blueprint
 ![Blueprint](https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/screenshots/screen4.png)
