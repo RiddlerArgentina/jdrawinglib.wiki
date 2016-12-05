@@ -1,7 +1,7 @@
 Here are some coding examples of `jdrawinglib`.
-Basically we have a [Canvas], and a lot of geometric elements. The canvas itself
+Basically we have a [`Canvas`], and a lot of geometric elements. The canvas itself
 is a `JPanel`, so you can use it however you see fit, but for beginners sake we
-also have a [CanvasFrame] which is the one that we'll use in the examples.
+also have a [`CanvasFrame`] which is the one that we'll use in the examples.
 
 ## Usage Template
 The basic template to create a `CanvasFrame` and setting everything up is as
@@ -48,11 +48,11 @@ The basic application logic is pretty simple, you create a new graphical
 element, modify its attributes and add it to the canvas.
 
 ## Basic graphical elements
-There are three basic _graphical elements_ all of which inherit from [GraphicE]:
+There are three basic _graphical elements_ all of which inherit from [`GraphicE`]:
 * `GraphicE`: The most basic elements, which are primarily defined by:
- * a color (more precisely a Paint)
+ * a color (more precisely a `Paint`)
  * a stroke, used to draw the element
- * and the possibility to be traslated on the (x,y) plane
+ * and the possibility to be traslated on the `(x,y)` plane
 * `GFillableE`: This extend a bit `GraphicE` by adding:
  * a `fill paint` which will be the one used to fill the element
  * and a `fill` flag which if `false` (_default_) will make `GFillableE` act as
@@ -103,14 +103,14 @@ Three basic categories can be found in the `extras` package:
 * `Formula` related classes:
  * `GFormula`: Solves an equation (`GCalculable`) for a given interval.
  * `GCalculable`: Wraps a formula in code.
- * `GCalculableTimer`: Solves an equation using multiple threads, this may sound silly, but check out [ParametricFun].
+ * `GCalculableTimer`: Solves an equation using multiple threads, this may sound silly, but check out [`ParametricFun`].
 
 
 ```
 //@TODO add code examples
 ```
 
-[Canvas]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/canvas/Canvas.java
-[CanvasFrame]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/canvas/CanvasFrame.java
-[GraphicE]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/elements/GraphicE.java
-[ParametricFun]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/samples/ParametricFun.jar
+[`Canvas`]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/canvas/Canvas.java
+[`CanvasFrame`]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/canvas/CanvasFrame.java
+[`GraphicE`]: https://github.com/dktcoding/jdrawinglib/blob/master/src/com/dkt/graphics/elements/GraphicE.java
+[`ParametricFun`]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/samples/ParametricFun.jar
