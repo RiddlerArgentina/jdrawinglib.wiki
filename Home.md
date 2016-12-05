@@ -13,7 +13,7 @@ library).
 
 ## Contact
 * Federico Vera `<dktcoding [at] gmail>`
-* [@dktcoding](https://twitter.com/dktcoding)
+* [@fedevera](https://telegram.me/fedevera)
 
 [here]: https://github.com/dktcoding/jdrawinglib
 [launchpad]: https://launchpad.net/jdrawinglib/+download
