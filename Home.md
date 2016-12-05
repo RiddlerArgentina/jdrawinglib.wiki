@@ -1,4 +1,4 @@
-# Welcome to the jdrawinglib wiki!
+# Welcome to the `jdrawinglib` wiki!
 `jdrawinglib` is a small library that will help you draw on a canvas with some 
 basic OOP. In here you'll find some basic documentation that will (hopefully)
 help you get started.
