@@ -6,7 +6,7 @@ help you get started.
 ## Getting started
 1. Get a copy of `jdrawinglib`:
   1. You can either build it from source with the instructions found in [here].
-  1. Or download a compiled version of the library [bin][docs][src]
+  1. Or download a compiled version of the library [0.4.1-jar] [0.4.1-doc] [0.4.1-src] 
 2. Browse the [examples] and test them (there are some included in the 
 library).
 3. Try some [sample applications].
@@ -18,6 +18,6 @@ library).
 [here]: https://github.com/dktcoding/jdrawinglib
 [examples]: https://github.com/dktcoding/jdrawinglib/wiki/Examples
 [sample applications]: https://github.com/dktcoding/jdrawinglib/wiki/Sample-Applications
-[bin]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/downloads/jdrawinglib-0.4.1.jar
-[docs]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/downloads/jdrawinglib-0.4.1-docs.jar
-[src]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/downloads/jdrawinglib-0.4.1-sources.jar
+[0.4.1-jar]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/downloads/jdrawinglib-0.4.1.jar
+[0.4.1-doc]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/downloads/jdrawinglib-0.4.1-docs.jar
+[0.4.1-src]: https://raw.githubusercontent.com/wiki/dktcoding/jdrawinglib/downloads/jdrawinglib-0.4.1-sources.jar
