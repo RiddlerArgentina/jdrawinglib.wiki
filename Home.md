@@ -12,7 +12,7 @@ library).
 3. Try some [sample applications].
 
 ## Contact
-* Federico Vera `<dktcoding [at] gmail>`
+* Federico Vera `<fede [at] riddler.com.ar>`
 * [@fedevera](https://telegram.me/fedevera)
 
 [here]: https://github.com/dktcoding/jdrawinglib
